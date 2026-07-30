@@ -8,10 +8,10 @@
      This is the list of my skills and tools I am studying!
 -->
 ### Main skills
-[![My Skills](https://skillicons.dev/icons?i=py,regex,github,git,mongodb,mysql,eclipse,java,spring,ts,js,nodejs,react,express,jest,jenkins,cpp,dotnet,html,css,bootstrap)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,java,ts,js,bash,react,nodejs,mysql,git,github,linux,docker,jest)](https://skillicons.dev)
 
 ### Studying
-[![Learning](https://skillicons.dev/icons?i=aws,azure,go,rust)](https://skillicons.dev)
+[![Learning](https://skillicons.dev/icons?i=aws,azure,kubernetes,terraform,go,rust)](https://skillicons.dev)
 
 ### Connect with me!
 <div>
